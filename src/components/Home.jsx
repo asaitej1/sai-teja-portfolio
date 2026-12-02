@@ -19,7 +19,7 @@ function Home () {
                 <p className='developer-role'>{developerRole}</p>
                 <p className='primary-skills'>{primarySkills}</p>
                 <p className='intro'>
-                    Full Stack Developer with 5+ years of experience building scalable enterprise web applications. I specialize in developing responsive, high-performance user interfaces with React, Angular, and TypeScript, along with backend services and REST APIs using Node.js and Express.js.
+                    Full Stack Developer with 4+ years of experience building scalable enterprise web applications. I specialize in developing responsive, high-performance user interfaces with React, Angular, and TypeScript, along with backend services and REST APIs using Node.js and Express.js.
                 </p>
                 <div className="hero-actions">
                     <CustomButton
